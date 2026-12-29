@@ -20,14 +20,14 @@ export default function ScrollSpy() {
                 href={`#${item}`}
                 className={cn(
                   'font-inter flex items-center gap-6 text-sm capitalize',
-                  isActive && 'font-semibold text-white',
+                  isActive && 'text-foreground font-semibold',
                 )}
               >
                 <div className='w-8'>
                   <span
                     className={cn(
                       'bg-gray block h-0.5 w-4 transition-all',
-                      isActive && 'w-8 bg-white',
+                      isActive && 'bg-foreground w-8',
                     )}
                   ></span>
                 </div>

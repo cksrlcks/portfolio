@@ -9,7 +9,7 @@ export default function BlogListPage() {
   return (
     <div className='mx-auto max-w-3xl'>
       <div className='mb-8 text-sm'>
-        전체 <b className='text-white'>{posts.length}</b>
+        전체 <b className='text-foreground'>{posts.length}</b>
       </div>
       <Suspense
         fallback={

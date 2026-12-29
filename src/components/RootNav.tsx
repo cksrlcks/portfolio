@@ -11,6 +11,7 @@ import {
 } from '@remixicon/react';
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
+import ThemeToggle from './ThemeToggle';
 
 const MENU = [
   {
@@ -65,7 +66,7 @@ export default function RootNav() {
                 href={item.href}
                 className={cn(
                   'text-sm font-medium capitalize md:text-[16px]',
-                  isActivePath(item.href, pathname) && 'text-white',
+                  isActivePath(item.href, pathname) && 'text-foreground',
                 )}
               >
                 {item.label}
@@ -79,12 +80,13 @@ export default function RootNav() {
             href='/search'
             className={cn(
               'flex h-8 w-8 items-center justify-center',
-              pathname.startsWith('/search') && 'text-white',
+              pathname.startsWith('/search') && 'text-foreground',
             )}
           >
             <RiSearchLine className='w-5' />
             <span className='sr-only'>검색</span>
           </Link>
+          <ThemeToggle />
           <a
             href='https://github.com/cksrlcks'
             target='_blank'
@@ -106,7 +108,7 @@ export default function RootNav() {
             onClick={() => setIsMenuOpen(false)}
           >
             <motion.div
-              className='absolute top-0 h-full w-[60%] min-w-[220px] bg-black'
+              className='bg-base absolute top-0 h-full w-[60%] min-w-[220px]'
               initial={{ x: '-100%', transition: { delay: 0.2 } }}
               animate={{ x: 0 }}
               exit={{ x: '-100%' }}
@@ -128,7 +130,7 @@ export default function RootNav() {
                     <Link
                       className={cn(
                         'block px-5 py-2 text-sm font-medium capitalize',
-                        isActivePath(item.href, pathname) && 'text-white',
+                        isActivePath(item.href, pathname) && 'text-foreground',
                       )}
                       href={item.href}
                       onClick={() => setIsMenuOpen(false)}

@@ -14,7 +14,7 @@ export default async function Page({
   if (!post) notFound();
 
   return (
-    <div className='prose prose-invert text-gray mx-auto max-w-3xl'>
+    <div className='prose dark:prose-invert text-gray mx-auto max-w-3xl'>
       <PostHeader post={post} />
       <PostBody post={post} />
       <PostFooter />

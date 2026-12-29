@@ -25,7 +25,7 @@ export default function BaseCard({ baseData, hover, children }: BaseCardProps) {
         </div>
       </div>
       {hover && (
-        <span className='pointer-events-none absolute top-1/2 left-1/2 h-[calc(100%+60px)] w-[calc(100%+60px)] -translate-x-1/2 -translate-y-1/2 rounded-lg border border-white/4 bg-white/4 opacity-0 backdrop-blur-xl transition-opacity lg:group-hover:opacity-100'></span>
+        <span className='border-foreground/4 bg-foreground/4 pointer-events-none absolute top-1/2 left-1/2 h-[calc(100%+60px)] w-[calc(100%+60px)] -translate-x-1/2 -translate-y-1/2 rounded-lg border opacity-0 backdrop-blur-xl transition-opacity lg:group-hover:opacity-100'></span>
       )}
     </div>
   );
@@ -46,7 +46,7 @@ export function ExperienceCard({
   return (
     <BaseCard baseData={experience} mode={mode} hover={hover}>
       <div className='space-y-4'>
-        <h3 className='font-semibold text-white'>{title}</h3>
+        <h3 className='text-foreground font-semibold'>{title}</h3>
         <div className='space-y-1 text-sm'>
           <p>{position}</p>
           <p>{period}</p>
@@ -57,7 +57,7 @@ export function ExperienceCard({
       {/* 주요업무 */}
       {tasks && (
         <div>
-          <h4 className='mb-2.5 text-sm text-white'>주요업무</h4>
+          <h4 className='text-foreground mb-2.5 text-sm'>주요업무</h4>
           <ul className='flex flex-col gap-1'>
             {tasks.map((task, index) => (
               <li key={index}>{task.title}</li>
@@ -69,7 +69,7 @@ export function ExperienceCard({
       {/* 주요성과 */}
       {results && (
         <div>
-          <h4 className='mb-2.5 text-sm text-white'>주요성과</h4>
+          <h4 className='text-foreground mb-2.5 text-sm'>주요성과</h4>
           <ul className='flex flex-col gap-1'>
             {results.map((result, index) => (
               <li key={index}>{result.title}</li>
@@ -84,7 +84,7 @@ export function ExperienceCard({
             <li key={index}>
               <div className='border-gray/20 mb-5 border-b pb-5'>
                 <div className='flex flex-col gap-6 md:flex-row'>
-                  <div className='flex-1 pt-1.5 text-white'>
+                  <div className='text-foreground flex-1 pt-1.5'>
                     {project.title}
                   </div>
                   <div className='flex flex-1 flex-wrap justify-end gap-1.5'>
@@ -143,7 +143,7 @@ export function ProjectCard({
             <div className='text-primary mb-1 text-sm font-semibold'>
               {projectType}
             </div>
-            <h3 className='font-semibold text-white'>{title}</h3>
+            <h3 className='text-foreground font-semibold'>{title}</h3>
             <p>{description}</p>
           </div>
 
@@ -176,7 +176,7 @@ export function ProjectCard({
         <div className='space-y-16 font-[16px]'>
           {background && (
             <div>
-              <h4 className='mb-6 text-sm text-white'>프로젝트 배경</h4>
+              <h4 className='text-foreground mb-6 text-sm'>프로젝트 배경</h4>
               <div className='space-y-2'>
                 {background.split('\n').map((line, index) => (
                   <p key={index}>{line}</p>
@@ -187,11 +187,11 @@ export function ProjectCard({
 
           {content && (
             <div>
-              <h4 className='mb-6 text-sm text-white'>구현 내용</h4>
+              <h4 className='text-foreground mb-6 text-sm'>구현 내용</h4>
               <ul className='flex flex-col gap-1 space-y-8'>
                 {content.map((item, index) => (
                   <li key={index}>
-                    <h5 className='mb-2 text-white'>{item.title}</h5>
+                    <h5 className='text-foreground mb-2'>{item.title}</h5>
                     <div className='space-y-2'>
                       {item.description
                         ?.split('\n')
@@ -205,11 +205,11 @@ export function ProjectCard({
 
           {roles && (
             <div>
-              <h4 className='mb-6 text-sm text-white'>주요 역할</h4>
+              <h4 className='text-foreground mb-6 text-sm'>주요 역할</h4>
               <ul className='flex flex-col gap-1 space-y-8'>
                 {roles.map((item, index) => (
                   <li key={index}>
-                    <h5 className='mb-2 text-white'>{item.title}</h5>
+                    <h5 className='text-foreground mb-2'>{item.title}</h5>
                     <div className='space-y-2'>{item.description}</div>
                   </li>
                 ))}
@@ -219,11 +219,11 @@ export function ProjectCard({
 
           {docs && (
             <div>
-              <h4 className='mb-6 text-sm text-white'>회고 및 문서</h4>
+              <h4 className='text-foreground mb-6 text-sm'>회고 및 문서</h4>
               <ul className='flex flex-col gap-1 space-y-8'>
                 {docs.map((item, index) => (
                   <li key={index}>
-                    <h5 className='mb-2 text-white'>{item.title}</h5>
+                    <h5 className='text-foreground mb-2'>{item.title}</h5>
                     <div className='mb-3'>{item.description}</div>
                     <Link
                       href={item.link || '#'}

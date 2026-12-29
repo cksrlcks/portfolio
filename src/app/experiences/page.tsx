@@ -10,7 +10,7 @@ export default function ExperiencesPage() {
         desc='다양한 분야에서의 폭넓은 경험을 바탕으로 성장해온 개발자입니다.'
       />
       <div>
-        <div className='border-gray/20 mb-14 hidden gap-4 border-b py-6 text-left font-semibold text-white md:flex'>
+        <div className='border-gray/20 text-foreground mb-14 hidden gap-4 border-b py-6 text-left font-semibold md:flex'>
           <div className='w-[25%]'>년도</div>
           <div>내용</div>
         </div>

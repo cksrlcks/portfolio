@@ -27,10 +27,10 @@ export default function Pagination({
         return (
           <li
             key={item}
-            className='h-8 w-8 rounded-sm transition-all hover:bg-gray-900'
+            className='hover:bg-foreground/8 h-8 w-8 rounded-sm transition-all'
           >
             {currentPage === item ? (
-              <span className='flex h-full w-full items-center justify-center font-semibold text-white'>
+              <span className='text-foreground flex h-full w-full items-center justify-center font-semibold'>
                 {item}
               </span>
             ) : (
