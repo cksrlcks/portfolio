@@ -95,12 +95,12 @@ export default function Search({ posts }: SearchProps) {
   return (
     <div className='mx-auto max-w-3xl space-y-10'>
       <header>
-        <div className='flex h-12 items-center gap-4 rounded-md border border-white/30 focus-within:border-white/100'>
+        <div className='border-foreground/30 focus-within:border-foreground/100 flex h-12 items-center gap-4 rounded-md border'>
           <input
             ref={inputRef}
             value={value}
             onChange={handleChange}
-            className='h-full w-full flex-1 px-3 text-white focus-visible:outline-none'
+            className='text-foreground h-full w-full flex-1 px-3 focus-visible:outline-none'
             placeholder='검색어를 입력해주세요'
           />
 

@@ -11,7 +11,7 @@ export default function ProjectsPage() {
       />
 
       <div>
-        <div className='border-gray/20 mb-14 hidden gap-4 border-b py-6 text-left font-semibold text-white md:flex'>
+        <div className='border-gray/20 text-foreground mb-14 hidden gap-4 border-b py-6 text-left font-semibold md:flex'>
           <div className='w-[25%]'>년도</div>
           <div>내용</div>
         </div>

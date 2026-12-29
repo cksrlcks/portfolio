@@ -18,7 +18,7 @@ export default function ExternalLink({
       href={href}
       target='_blank'
       rel='noopener noreferrer'
-      className='font-inter inline-flex items-center gap-2 text-sm font-semibold text-white hover:underline'
+      className='font-inter text-foreground inline-flex items-center gap-2 text-sm font-semibold hover:underline'
       onClick={(e) => e.stopPropagation()}
     >
       {type === 'link' ? <RiLink size={14} /> : <RiGithubFill size={14} />}

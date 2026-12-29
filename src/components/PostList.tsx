@@ -15,7 +15,7 @@ export default function PostList({ posts }: PostListProps) {
           className='border-gray/20 mb-8 border-b pb-8 last:border-none'
         >
           <Link href={`/post/${post.slug}`}>
-            <h2 className='mb-2 font-medium text-white'>
+            <h2 className='text-foreground mb-2 font-medium'>
               {post.metadata.title}
             </h2>
             <p className='mb-2 text-sm'>{post.metadata.description}</p>

@@ -41,7 +41,7 @@ export default function ScrollTopButton() {
               className='bg-primary flex h-10 w-10 cursor-pointer items-center justify-center rounded-full'
               onClick={handleGoTop}
             >
-              <RiArrowUpLine className='w-4 text-black' />
+              <RiArrowUpLine className='w-4 text-white dark:text-black' />
               <span className='sr-only'>상단으로</span>
             </button>
           </motion.div>

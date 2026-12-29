@@ -1,7 +1,7 @@
 export default function About() {
   return (
     <>
-      <h2 className='font-inter mb-4 font-semibold text-white lg:hidden'>
+      <h2 className='font-inter text-foreground mb-4 font-semibold lg:hidden'>
         About
       </h2>
       <div className='space-y-8'>
@@ -20,7 +20,7 @@ export default function About() {
           </p>
         </div>
         <div>
-          <h3 className='mb-2 text-white'>핵심역량</h3>
+          <h3 className='text-foreground mb-2'>핵심역량</h3>
           <ul className='space-y-2'>
             <li>
               요구사항에 맞춰 목적에 적합한 컴포넌트를 설계하고 구현할 수
@@ -41,7 +41,7 @@ export default function About() {
           </ul>
         </div>
         <div>
-          <h3 className='mb-2 text-white'>기술스택</h3>
+          <h3 className='text-foreground mb-2'>기술스택</h3>
           <ul className='space-y-2'>
             <li>React, Next.js, TypeScript, JavaScript, HTML, CSS</li>
             <li>Tailwind CSS, Styled Components</li>

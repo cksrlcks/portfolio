@@ -9,7 +9,7 @@ export default function MoreButton({
   return (
     <Link
       href={href}
-      className='inline-flex items-center gap-2.5 text-sm font-semibold text-white hover:underline'
+      className='text-foreground inline-flex items-center gap-2.5 text-sm font-semibold hover:underline'
     >
       {children}
       <RiArrowRightLine size={14} />

@@ -1,14 +1,27 @@
 @import "tailwindcss";
 @plugin '@tailwindcss/typography';
 
+/* 기본은 다크, <html class="light"> 이면 라이트 */
+@custom-variant dark (&:where(:root:not(.light) *));
+
 :root {
   --font-pretendard: 'Pretendard Variable', sans-serif;
   --font-inter: 'Inter', serif;
   --background-base: #030614;
   --background-muted: #080B19;
-  --text-muted: #808FA9;
+  --text-muted: #B0BCCF;
   --text-primary: #83BDFF;
-  --text-white: #ffffff;
+  --text-foreground: #ffffff;
+  color-scheme: dark;
+}
+
+:root.light {
+  --background-base: #ffffff;
+  --background-muted: #F4F6FA;
+  --text-muted: #3F4B5F;
+  --text-primary: #1650A3;
+  --text-foreground: #0B1220;
+  color-scheme: light;
 }
 
 @theme {
@@ -17,7 +30,7 @@
   --color-muted: var(--background-muted); 
   --color-gray: var(--text-muted); 
   --color-primary: var(--text-primary); 
-  --color-white: var(--text-white); 
+  --color-foreground: var(--text-foreground); 
 }
 
 body {
@@ -29,5 +42,5 @@ body {
 
 b{
   font-weight:600;
-  color:var(--text-white)
+  color:var(--text-foreground)
 }

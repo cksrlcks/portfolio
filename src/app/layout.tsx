@@ -28,8 +28,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang='ko'>
+    <html lang='ko' suppressHydrationWarning>
       <head>
+        {/* 첫 페인트 전에 테마를 적용해 깜빡임을 막는다 */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light')`,
+          }}
+        />
         <link
           rel='stylesheet'
           as='style'
